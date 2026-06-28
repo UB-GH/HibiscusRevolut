@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plugin xmlns="http://www.willuhn.de/schema/jameica-plugin"
+        name="HibiscusRevolut"
+        version="1.0.0"
+        class="de.beierlein.hibiscusrevolut.Plugin">
+
+  <description>Hibiscus Plugin for Revolut Business account synchronisation via Revolut Business API</description>
+
+  <requires jameica="2.6.0+">
+    <import plugin="hibiscus" version="2.6.0+" />
+  </requires>
+
+  <classfinder>
+    <include>HibiscusRevolut\.jar</include>
+    <include>.*\.class</include>
+    <include>ext_.*\.jar</include>
+  </classfinder>
+
+</plugin>
